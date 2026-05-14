@@ -16,6 +16,20 @@
 
 ---
 
+## z0d1ak Recruitment Transmission
+
+This fork is being used as a warm-up intelligence screen for the `z0d1ak` recruitment CTF.
+
+Four authentic `zdk{...}` transmissions were once scattered across this repository. They did not all survive on `main`: one was scrubbed from an older file revision, one never reached the default branch, one was preserved as a Git object after its path was cleaned up, and one still clings to a late-night tag note. Many lookalike signals were left behind on purpose.
+
+Recover the four authentic piece flags, submit them to the private verifier one by one, and use the revealed master flag for the scoreboard.
+
+Rules:
+
+- Upstream `ACM-VIT/conclave` is out of scope.
+- Cloning this repository is allowed and may help.
+- Not every `zdk{...}` string you find is real.
+
 ## Table of Contents
 
 - [About](#about)
